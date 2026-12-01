@@ -2,14 +2,14 @@
 Title: Web
 url: /services/web-design-development-services/
 seo:
-  title: Website Design in Green Bay, WI | Website Development in Green Bay, WI | Grow Your Business with Custom Website Design, Responsive Web Development, Local SEO, and Conversion-Focused Website Designs for Companies Across Green Bay, Wisconsin
+  title: Website Design in Green Bay, WI | Website Development in Green Bay, WI | Grow Your Business with Custom Web Design, Responsive Web Development, Local SEO, and Conversion-Focused Web Designers for Companies Across Green Bay, Wisconsin
   description: Get custom website design in Green Bay, WI, built for accessibility, security and performance. Create a website that works for your business. Request a quote today.
   featured_image: "images/background-images/Insight-Social-Preview.jpg"
   featured_image_alt: Website Design and Development page hero image
 hero_title: Our websites don’t just look great, they <span class="emphasis-red">perform.</span>
-hero_h1: Website design and website development services in Green Bay, WI
+hero_h1: Website design in Green Bay, WI
 intro:
-  prehead: Green Bay Website Design
+  prehead: Green Bay Web Design
   subhead: Your website should help <span class="emphasis-red">grow your business</span>
   description: >-
     A good-looking website is only part of the job. Your website should help people find your business, understand what you offer, trust what they see and know what to do next.
@@ -250,7 +250,7 @@ content_blocks:
     background_color: black
   - type: faqs
     preheading:
-    heading: Common questions about website design, website development, SEO and ongoing support
+    heading: Common questions about web design, website development, SEO and ongoing support
     body: >-
       
     button:
@@ -262,17 +262,17 @@ content_blocks:
     questions: 
       - question: How much does a website designer cost in Green Bay?
         answer: >-
-          A website designer in Green Bay costs anywhere from $3,000 to $20,000+ for a small-business website. Website design costs vary based on page count, custom functionality, content creation, SEO and ongoing maintenance. Most high-performing lead generation websites take hundreds of hours to plan, design and build.
+          Web designers in Green Bay, Wisconsin cost anywhere from $3,000 to $20,000+ for a small-business website. Professional Green Bay web design services can vary in cost based on page count, custom functionality, content creation, SEO services and ongoing maintenance. Most high-performing lead generation websites take hundreds of hours to plan, design and build.
 
           
       - question: How long does it take to design a website with a Green Bay website designer?
         answer: >-
-          Designing a website with a Green Bay website designer typically takes 1-2 weeks. Timelines depend on the number of page template designs needed, functionality, content readiness, revisions and client feedback speed.
+          Designing a website with Green Bay web designers typically takes 1-2 weeks. Timelines depend on the number of page template designs needed, functionality, content readiness, revisions and client feedback speed.
 
           
       - question: How long does it take to develop a website with a Green Bay website developer?
         answer: >-
-          Developing a website with a Green Bay developer typically takes 4-12 weeks. A simple 5-10 page website may take 2-6 weeks, while a custom website can take 6-12 weeks or longer. Development time depends on design complexity, page count, functionality, content readiness, integrations, testing, revisions and client approval speed.  
+          Developing a website with a Green Bay, Wisconsin developer typically takes 4-12 weeks. A simple 5-10 page website may take 2-6 weeks, while a custom website can take 6-12 weeks or longer. Development time depends on design complexity, page count, functionality, content readiness, integrations, testing, revisions and client approval speed.  
 
           
       - question: What's the difference between a website designer and website developer?
@@ -282,7 +282,7 @@ content_blocks:
           
       - question: What's included in a website design project?
         answer: >-
-          A website design project typically includes planning, site architecture, visual design, content placement and revisions. Most projects also include basic SEO setup, contact forms, analytics integration, testing and launch support. Exact deliverables depend on the website’s size, functionality, content requirements and project scope. 
+          A website design project typically includes planning, site architecture, visual design, content placement and revisions. Most projects also include basic website SEO setup, contact forms, analytics integration, testing and launch support. Exact deliverables depend on the website’s size, functionality, content requirements and project scope. 
 
           
       - question: Does a website developer handle SEO and digital marketing setup?
@@ -297,22 +297,12 @@ content_blocks:
           
       - question: How much does website maintenance cost?
         answer: >-
-          Website maintenance typically costs $150-$500 per month for small business websites and $500-$5,000+ per month for complex or high-traffic sites. Costs depend on website size, CMS updates, security, backups, content changes and hosting. E-commerce and custom websites usually require higher maintenance budgets.
-
-          
-      - question: How often should you update your website?
-        answer: >-
-          Update your website whenever information becomes outdated and review key content at least every 3-6 months. Update security patches, plugins and software as soon as stable updates become available. Publishing schedules vary by business, but regular content updates help keep product details, prices, contact information and services accurate.
-
-          
-      - question: What makes a website actually convert visitors into customers?
-        answer: >-
-          A website converts visitors into customers by matching their needs with a clear offer and an easy path to action. Strong conversion-focused websites use clear messaging, visible calls to action, persuasive proof, several strong trust builders, fast loading speeds, mobile-friendly design, simple navigation and low-friction contact forms.
+          Website maintenance typically costs $150-$500 per month for small business websites and $500-$5,000+ per month for complex or high-traffic sites. Costs depend on website size, CMS updates, security, backups, content changes and hosting. Ecommerce and custom websites usually require higher maintenance budgets.
 
           
       - question: Can a website really improve my business revenue?
         answer: >-
-          A website can improve business revenue by attracting qualified visitors and converting them into customers. Effective websites increase sales opportunities through clear offers, strong calls to action, online purchasing, lead-generation forms and persuasive trust signals. Revenue impact depends on traffic quality, conversion rate, customer value and overall marketing effectiveness.
+          Yes, a well-designed website can help businesses increase revenue by attracting qualified visitors and converting them into customers. Professional Green Bay web design focuses on creating more sales opportunities through clear offers, strong calls to action, online purchasing options, lead-generation forms, and trust signals. The impact on revenue depends on traffic quality, conversion rates, customer value, and overall marketing effectiveness.
 
 
     background_color: black
