@@ -4,7 +4,7 @@ draft: false
 seo:
   title: Senior Designer Careers At Insight Creative, Inc.
   description: Insight Creative is always seeking talented team players! Browse marketing communications jobs in digital, web, copy, design and more in Green Bay, Wisconsin.
-  featured_image: "images/background-images/Insight-Social-Preview.jpg"
+  featured_image:
 hero:
   head: Senior Designer
   subhead:

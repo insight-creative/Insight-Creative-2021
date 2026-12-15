@@ -3,7 +3,7 @@ Title: Careers
 seo:
   title: Careers At Insight
   description: Insight Creative is always seeking talented team players! Browse marketing communications jobs in digital, web, copy, design & more in Green Bay, Wisconsin.
-  featured_image: "images/background-images/Insight-Social-Preview.jpg"
+  featured_image:
 hero:
   head: We’re <span class="friday-vibes-white">always</span> seeking talented <span class="emphasis-red">team players.</span>
   body: When it comes to finding the right fit, we’re very selective. And you should be too.
