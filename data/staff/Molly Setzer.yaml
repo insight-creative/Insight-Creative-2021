@@ -2,11 +2,9 @@ name: Molly Setzer
 first_name: Molly
 job_title: Vice President of Integrated Media
 bio: >-
-  Meet Molly, Insight’s resident media maven. 
+  As our vice president of integrated media, Molly helps our clients navigate the ever-changing marketing landscape to develop and manage an effective media marketing strategy for their brand, goals and budget. 
 
-
-  As our director of paid and earned media, Molly helps our clients navigate the ever-changing marketing landscape to develop and manage an effective media marketing strategy for their brand, goals and budget.
-communication_with_substance_block: 
+communication_with_substance_block:
   enabled: true
   body: Molly embodies communication with substance by breaking down complex technical jargon, data and concepts into easily digestible information so that our clients can understand and feel confident about their media mix.
 history_block:
@@ -14,15 +12,14 @@ history_block:
   body: >-
     Molly dreamed of being on the big screen as a child, which led to a career in broadcast TV and ultimately brought her to Insight in 2008.
 
-
-    Molly joined the Insight team as a copywriter and video producer for multiple years before transitioning to media in 2013. She worked her way up from media coordinator to buyer to director.
+    Molly joined the Insight team as a copywriter and video producer for multiple years before transitioning to media in 2013. She worked her way up from media coordinator to buyer to manager to director to VP.
 quote:
   body: Working with a truly brilliant team of people. I am always impressed with how intelligent our team is, and how willing everyone is to share information and ideas so we can all be informed on the latest in marketing and provide the best results for our clients.
 fun_fact: 
   enabled: true
   body: Molly's passion outside of work is learning new things in the health and wellness space with a particular interest in nutrition and food as medicine.  She is also our resident (thoughtful) question-asker!
 marketing_tip:
-  body: Optimize your website to be mobile-friendly or you are essentially irrelevant. Over half of online searches and web visits are now made from mobile devices.
+  body: Don’t be afraid of advertising and all the new options out there right now. Let people who love advertising help you figure out the best tactics to use, and ask all the questions you want until you feel comfortable.
 image_jpg: /images/staff/Molly-Setzer.jpg
 department: "Media"
 weight: "1"

@@ -4,7 +4,7 @@
         <h1 class="no-margin text-center-m">{{ .Params.hero.head | markdownify }}</h1>
         <h2 class="h5 text-center-m">{{ .Params.hero.copy | markdownify }}</h2>
         <div class="sales-grid">
-            {{ range sort .Site.Data.staff "weight" "asc" }}
+            {{ range sort hugo.Data.staff "weight" "asc" }}
                 {{ if and (eq .department "Sales") (ne .name "McKenzie Kalscheuer") }}
                 <div class="sales-grid__sales text-center">
                     <div class="staff-card__image-wrapper background-circle background-circle--lg">

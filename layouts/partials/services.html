@@ -9,7 +9,7 @@
   </div>
   <div class="wrapper-lg">
     <div class="service-list__grid">
-      {{ range .Site.Data.services }}
+      {{ range hugo.Data.services }}
       <a href="{{ .url }}" class="service-list__link fade-staggered">
         <div class="service-list__service-card flex flex-center">
           <div class="service-list__icon-wrapper w-40">

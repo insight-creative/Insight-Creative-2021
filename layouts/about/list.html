@@ -56,7 +56,7 @@
     </div>
     <div class="block">
         <div class="grid-4">
-            {{ range sort .Site.Data.staff "about_order" "asc" }}
+            {{ range sort hugo.Data.staff "about_order" "asc" }}
                 {{ if .about_order }}
                 <a href="/about/{{ .name | urlize }}/" class="staff-card bg-black fade-up">
                     <div class="staff-card__inner text-center">

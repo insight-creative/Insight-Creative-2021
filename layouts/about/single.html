@@ -2,53 +2,53 @@
 <section id="author" class="author">
     <div class="author__hero wrapper block">
         <div class="author__image-wrapper">
-            <img src="{{ (index .Site.Data.staff .Params.author).image_jpg }}" alt="headshot of Insight Creative's {{ (index .Site.Data.staff .Params.author).job_title }}, {{ (index .Site.Data.staff .Params.author).name }}" class="author__image">
+            <img src="{{ (index hugo.Data.staff .Params.author).image_jpg }}" alt="headshot of Insight Creative's {{ (index hugo.Data.staff .Params.author).job_title }}, {{ (index hugo.Data.staff .Params.author).name }}" class="author__image">
         </div>
         <div class="wrapper-sm">
-            <h1 class="author__name text-center">{{ (index .Site.Data.staff .Params.author).name }}</h1>
-            <h2 class="h5 author__job-title text-tertiary text-center shift-up">{{ (index .Site.Data.staff .Params.author).job_title }}</h2>
+            <h1 class="author__name text-center">{{ (index hugo.Data.staff .Params.author).name }}</h1>
+            <h2 class="h5 author__job-title text-tertiary text-center shift-up">{{ (index hugo.Data.staff .Params.author).job_title }}</h2>
         </div>
         <div class="flow">
-            {{ (index .Site.Data.staff .Params.author).bio | markdownify }}
+            {{ (index hugo.Data.staff .Params.author).bio | markdownify }}
         </div>
     </div>
-    {{ if (index .Site.Data.staff .Params.author).communication_with_substance_block.enabled }}
+    {{ if (index hugo.Data.staff .Params.author).communication_with_substance_block.enabled }}
     <div class="block bg-black">
         <div class="wrapper-md flex flex-column flex-row-m">
             <div class="w-100 w-60-m flow">
                 <h2>Communication <span class="friday-vibes-white">with</span> <span class="emphasis-red">substance.<sup>SM</sup></span></h2>
-                {{ (index .Site.Data.staff .Params.author).communication_with_substance_block.body | markdownify }}
-                <h2> {{ (index .Site.Data.staff .Params.author).history_block.heading }} </h2>
-                {{ (index .Site.Data.staff .Params.author).history_block.body | markdownify }}
+                {{ (index hugo.Data.staff .Params.author).communication_with_substance_block.body | markdownify }}
+                <h2> {{ (index hugo.Data.staff .Params.author).history_block.heading }} </h2>
+                {{ (index hugo.Data.staff .Params.author).history_block.body | markdownify }}
             </div>
             <div class="w-100 w-40-m flow mt-3 mt-0-m ml-3-m">
                 <div class="card bg-black-2 flow fade-up">
-                    <h2 class="h4 b text-center text-secondary" style="max-width: 300px; margin: 0 auto;">To {{ (index .Site.Data.staff .Params.author).first_name }}, working at Insight means...</h2>
+                    <h2 class="h4 b text-center text-secondary" style="max-width: 300px; margin: 0 auto;">To {{ (index hugo.Data.staff .Params.author).first_name }}, working at Insight means...</h2>
                     {{ partialCached "svg-icons/quote-blue.svg" . }}
-                    <p>{{ (index .Site.Data.staff .Params.author).quote.body }}</p>
+                    <p>{{ (index hugo.Data.staff .Params.author).quote.body }}</p>
                 </div>
                 <div class="card bg-black-2 flow fade-up">
-                    <h2 class="h4 b text-center text-secondary">{{ (index .Site.Data.staff .Params.author).first_name }}'s #1 marketing tip</h2>
+                    <h2 class="h4 b text-center text-secondary">{{ (index hugo.Data.staff .Params.author).first_name }}'s #1 marketing tip</h2>
                     {{ partialCached "svg-icons/quote-blue.svg" . }}
-                    <p>{{ (index .Site.Data.staff .Params.author).marketing_tip.body | safeHTML}}</p>
+                    <p>{{ (index hugo.Data.staff .Params.author).marketing_tip.body | safeHTML}}</p>
                 </div>
             </div>
         </div>
     </div>
     {{ end }}
-    {{ if (index .Site.Data.staff .Params.author).fun_fact.enabled}}
+    {{ if (index hugo.Data.staff .Params.author).fun_fact.enabled}}
     <div class="block">
         <div class="wrapper flow">
             <h2>Fun fact</h2>
-            <p>{{ (index .Site.Data.staff .Params.author).fun_fact.body | markdownify }}</p>
-            <h3>Interested in working with {{ (index .Site.Data.staff .Params.author).first_name }}?</h3>
+            <p>{{ (index hugo.Data.staff .Params.author).fun_fact.body | markdownify }}</p>
+            <h3>Interested in working with {{ (index hugo.Data.staff .Params.author).first_name }}?</h3>
             <a href="/contact/" class="btn btn-primary">Contact Us</a>
         </div>
     </div>
     {{ end }}
 </section>
 <section id="author-posts" class="authors-posts block">
-    <h2 class="text-center">Posts by {{ (index .Site.Data.staff .Params.author).name }}</h2>
+    <h2 class="text-center">Posts by {{ (index hugo.Data.staff .Params.author).name }}</h2>
     <div class="wrapper-md">
         <hr>
         <div class="authors-posts__inner post-wrapper pt-9">

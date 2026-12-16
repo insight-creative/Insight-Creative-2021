@@ -1,4 +1,4 @@
-{{ range sort .Site.Data.staff "weight" "desc" }}
+{{ range sort hugo.Data.staff "weight" "desc" }}
 {{ if eq .department "Design" }}
 <a href="/about/{{ .name | urlize }}/" class="staff-card bg-black fade-staggered">
     <div class="staff-card__inner text-center">

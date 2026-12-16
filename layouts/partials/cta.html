@@ -3,7 +3,7 @@
         <div class="site-cta__content block bg-red fade-up">
             <div class="site-cta__inner flow">
                 <div class="sales-grid">
-                    {{ range sort .Site.Data.staff "weight" "asc" }}
+                    {{ range sort hugo.Data.staff "weight" "asc" }}
                         {{ if and (eq .department "Sales") }}
                         <div class="site-cta__sales">
                             <div class="staff-card__image-wrapper background-circle background-circle--lg">
