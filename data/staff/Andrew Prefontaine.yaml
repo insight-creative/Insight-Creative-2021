@@ -1,29 +1,29 @@
-#name: Andrew Prefontaine
-#first_name: Andrew
-#job_title: Web Developer
-#bio: >-
-#  Meet Andrew Prefontaine, Insight’s video gamer and Scandinavian mythology buff.
-#
-#
-#  As our Web Developer, Andrew connects design and programming so website builds hold together.
-#communication_with_substance_block:
-#  enabled: true
-#  body: "Andrew embodies communication with substance by solving what he calls the website puzzle: connecting what people see with the behind-the-scenes coding that makes a site perform."
-#history_block:
-#  heading: How he got here
-#  body: >-
-#    In 2020, Andrew earned his Web Programming certificate from Northeast Wisconsin Technical College in Green Bay. Shortly after, his credentials landed him a Web Programmer position at Herkimer Media, where he stayed until 2025.
-#
-#
-#    His web experience, combined with his regular freelance work for Insight, made him a great fit for our Web Developer role.
-#quote:
-#  body: Getting to do what I love to do with a great crew. It’s really fulfilling creatively and personally.
-#fun_fact:
-#  enabled: true
-#  body: Andrew has wanderlust. His bucket list includes a multi-country trip to Ireland, England, Italy and Greece. His Norwegian heritage also draws him to exploring the fjords of Norway.
-#marketing_tip:
-#  body: Don’t underestimate the role your website plays in marketing strategy. Experiment with it. Being different works when it’s done right.
-#image_jpg: /images/staff/Andrew-Prefontaine.jpeg
-#department: "Web Department"
-#weight: "3"
-#about_order: 20
+name: Andrew Prefontaine
+first_name: Andrew
+job_title: Web Developer
+bio: >-
+  Meet Andrew Prefontaine, Insight’s video gamer and Scandinavian mythology buff.
+
+
+  As our Web Developer, Andrew connects design and programming so website builds hold together.
+communication_with_substance_block:
+  enabled: true
+  body: "Andrew embodies communication with substance by solving what he calls the website puzzle: connecting what people see with the behind-the-scenes coding that makes a site perform."
+history_block:
+  heading: How he got here
+  body: >-
+    In 2020, Andrew earned his Web Programming certificate from Northeast Wisconsin Technical College in Green Bay. Shortly after, his credentials landed him a Web Programmer position at Herkimer Media, where he stayed until 2025.
+
+
+    His web experience, combined with his regular freelance work for Insight, made him a great fit for our Web Developer role.
+quote:
+  body: Getting to do what I love to do with a great crew. It’s really fulfilling creatively and personally.
+fun_fact:
+  enabled: true
+  body: Andrew has wanderlust. His bucket list includes a multi-country trip to Ireland, England, Italy and Greece. His Norwegian heritage also draws him to exploring the fjords of Norway.
+marketing_tip:
+  body: Don’t underestimate the role your website plays in marketing strategy. Experiment with it. Being different works when it’s done right.
+image_jpg: /images/staff/andrew-prefontaine.jpg
+department: "Web Department"
+weight: "3"
+about_order: 20

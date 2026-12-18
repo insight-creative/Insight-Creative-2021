@@ -1,29 +1,29 @@
-#name: Christian Rasmussen
-#first_name: Christian
-#job_title: Marketing Account Coordinator
-#bio: >-
-#  Meet Christian, Insight’s resident golf pro and 5th-generation Green Bay Packers season ticket holder.
-#
-#
-#  As our Marketing Account Coordinator, his attention to detail, positivity and people skills score big.
-#communication_with_substance_block:
-#  enabled: true
-#  body: Christian embodies communication with substance by keeping teams aligned, projects flowing across departments, and deadlines firmly in sight.
-#history_block:
-#  heading: How he got here
-#  body: >-
-#    Christian brings loads of life experience to Insight Creative. A top student and four-year varsity golf team member at Luxemburg High School, he continued his education at the University of Wisconsin-Whitewater. After attending for two years, he returned to Northeast Wisconsin to pursue work in B2B newspaper advertising sales and consulting at the Green Bay Press Times.
-#
-#
-#    Christian’s critical thinking skills and attention to detail made transitioning to agency life a natural next step in his career, ultimately landing him the role as Insight’s Marketing Account Coordinator. A “people person” at heart, Christian exemplifies our Human First philosophy every day.
-#quote:
-#  body: Being part of a team that’s truly invested in helping the people behind the brands we market. I really enjoy the human connection.
-#fun_fact:
-#  enabled: true
-#  body: Being a 5th-generation Green Bay Packers season ticket holder, Christian undoubtedly backs The Pack. However, few know he does it with international flair. Years ago at the team’s training camp, he met a fellow fan visiting from Spain. They still correspond and connect at Lambeau Field for a game annually.
-#marketing_tip:
-#  body: Brands are built on quality and consistency
-#image_jpg: /images/staff/Christian-Rasmussen.jpeg
-#department: "Sales"
-#weight: "3"
-#about_order: 21
+name: Christian Rasmussen
+first_name: Christian
+job_title: Marketing Account Coordinator
+bio: >-
+  Meet Christian, Insight’s resident golf pro and 5th-generation Green Bay Packers season ticket holder.
+
+
+  As our Marketing Account Coordinator, his attention to detail, positivity and people skills score big.
+communication_with_substance_block:
+  enabled: true
+  body: Christian embodies communication with substance by keeping teams aligned, projects flowing across departments, and deadlines firmly in sight.
+history_block:
+  heading: How he got here
+  body: >-
+    Christian brings loads of life experience to Insight Creative. A top student and four-year varsity golf team member at Luxemburg High School, he continued his education at the University of Wisconsin-Whitewater. After attending for two years, he returned to Northeast Wisconsin to pursue work in B2B newspaper advertising sales and consulting at the Green Bay Press Times.
+
+
+    Christian’s critical thinking skills and attention to detail made transitioning to agency life a natural next step in his career, ultimately landing him the role as Insight’s Marketing Account Coordinator. A “people person” at heart, Christian exemplifies our Human First philosophy every day.
+quote:
+  body: Being part of a team that’s truly invested in helping the people behind the brands we market. I really enjoy the human connection.
+fun_fact:
+  enabled: true
+  body: Being a 5th-generation Green Bay Packers season ticket holder, Christian undoubtedly backs The Pack. However, few know he does it with international flair. Years ago at the team’s training camp, he met a fellow fan visiting from Spain. They still correspond and connect at Lambeau Field for a game annually.
+marketing_tip:
+  body: Brands are built on quality and consistency
+image_jpg: /images/staff/christian-rasmussen.jpg
+department: "Sales"
+weight: "3"
+about_order: 21
